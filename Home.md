@@ -6,4 +6,5 @@
 Welcome to the **Rotor Core Android library - wiki**, here you'll find all information about the implementation and use of Rotor Core library.
 
 [- Get Started](https://github.com/rotorlab/core-kotlin/wiki/Get-Started)
+
 [- Background Service](https://github.com/rotorlab/core-kotlin/wiki/Background-Service)
